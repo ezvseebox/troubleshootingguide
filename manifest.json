@@ -1,0 +1,8 @@
+{
+  "name": "EZ vSeeBox Troubleshooting Guide",
+  "short_name": "vSeeBox Fixes",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0a0010",
+  "theme_color": "#9933ff"
+}
